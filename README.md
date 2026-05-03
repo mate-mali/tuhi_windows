@@ -1,3 +1,12 @@
+This is personal project built on top of https://github.com/tuhiproject/tuhi
+
+It is adaptation that:
+- works on windows console
+- it is sometimes stable 
+- got rid of original frontend because i needed it tu run as service in the background
+- was originally supposed to automatically trigger Azure vision on sync and append changes to the daily not files (md) however i never had time to finish it 
+
+
 ![tuhi-logo](data/org.freedesktop.Tuhi.svg)
 
 Tuhi

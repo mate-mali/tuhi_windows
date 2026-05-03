@@ -1,0 +1,32 @@
+# ── Windows-native CLI (tuhi-win.py) ──────────────────────────────────────────
+# All packages below install with pip on Windows — no C compiler required.
+
+bleak           # BLE via WinRT (replaces BlueZ / PyGObject)
+svgwrite        # SVG export
+pycairo         # PNG export  (official Windows wheels on PyPI)
+
+# ── Original Linux GUI/server (tuhi-server.py + tuhi-gui) ────────────────────
+# These require a Linux system or MSYS2 on Windows.
+
+PyGObject       # gi.repository (GObject, Gio, GLib, Gtk, Gdk, GdkPixbuf)
+pyxdg           # xdg.BaseDirectory
+
+# ── Shared tooling ────────────────────────────────────────────────────────────
+
+PyYAML          # yaml  (tools/raw-log-converter.py, test/test_strokes.py)
+
+# ── Test dependencies ─────────────────────────────────────────────────────────
+
+pytest          # test/test_messages.py, test/test_strokes.py
+
+# ── OCR / AI transcription (optional) ────────────────────────────────────────
+# Requires an Azure AI Vision resource (free tier: 5000 transactions/month).
+# Create one at: https://portal.azure.com
+#
+# pip install azure-cognitiveservices-vision-computervision msrest
+# pip install keyring   ← stores Azure credentials in Windows Credential Manager
+
+
+# ── Developer tools only ──────────────────────────────────────────────────────
+
+btsnoop         # tools/parse_log.py  (Bluetooth capture log parser)

@@ -3,3 +3,4 @@ flatpak*
 tuhi.egg-info
 __pycache__
 *.swp
+tuhi.yaml

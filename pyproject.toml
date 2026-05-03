@@ -1,0 +1,13 @@
+[project]
+name = "tuhi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "bleak>=3.0.1",
+    "google-generativeai>=0.8.6",
+    "pycairo>=1.29.0",
+    "pyyaml>=6.0.3",
+    "svgwrite>=1.4.3",
+]
